@@ -1,7 +1,9 @@
-**Theorem.** The set of natural numbers equal to the sum of the factorials of their decimal digits is exactly $\{1, 2, 145, 40585\}$. That is,
+**Theorem.** The set of natural numbers $n$ satisfying $n = \sum_{d \mid\mid n} d!$ (where the sum is taken over the digits of $n$) is exactly $\{1, 2, 145, 40585\}$; that is,
+$$\{ n \in \mathbb{N} \mid \sigma!(n) = n \} = \{1, 2, 145, 40585\},$$
+where $\sigma!(n)$ denotes the digit-factorial sum of $n$.
 
-$$\{n \in \mathbb{N} \mid \sum_{d \,\in\, \text{digits}(n)} d! = n\} = \{1, 2, 145, 40585\},$$
+*Proof.* We show the two sets are equal by proving mutual inclusion, i.e., for every $n \in \mathbb{N}$, $\sigma!(n) = n$ if and only if $n \in \{1, 2, 145, 40585\}$.
 
-where $\text{digits}(n)$ denotes the list of decimal digits of $n$.
+$(\Rightarrow)$ Suppose $\sigma!(n) = n$. By \textbf{Solutions Bounded}, any fixed point of the digit-factorial sum satisfies $n \leq 7 \cdot 9!$. Since $n$ lies in this finite range, \textbf{Exhaustive Verification} applies and confirms that $n \in \{1, 2, 145, 40585\}$.
 
-*Proof.* Unsolved.
+$(\Leftarrow)$ Suppose $n \in \{1, 2, 145, 40585\}$. Each such $n$ trivially satisfies $n \leq 7 \cdot 9!$, so \textbf{Exhaustive Verification} applies in the reverse direction, yielding $\sigma!(n) = n$. $\blacksquare$
